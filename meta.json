@@ -1,0 +1,43 @@
+{
+ "id": "w326",
+ "repo": "yoshidashoinshokan-kurushimamatabee-odamurainosuke-katsurakogoro-kuboseitaroate",
+ "repository": "https://github.com/boku-kai/yoshidashoinshokan-kurushimamatabee-odamurainosuke-katsurakogoro-kuboseitaroate",
+ "title": "吉田松陰書簡 来島又兵衛・小田村伊之助・桂小五郎・久保清太郎宛",
+ "writer": "吉田松陰",
+ "script": "行書・草書",
+ "era": "幕末",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/8737529",
+   "title": "吉田松陰書簡　来島又兵衛・小田村伊之助・桂小五郎・久保清太郎宛",
+   "year": 1859,
+   "source": "https://dl.ndl.go.jp/pid/8737529",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/8737529/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/8737529/images/001.jpg",
+     "thumb": "ndl/8737529/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/8737529/R0000001",
+     "width": 3032,
+     "height": 2048,
+     "rect": [
+      150,
+      340,
+      2670,
+      1030
+     ]
+    }
+   ]
+  }
+ ]
+}
